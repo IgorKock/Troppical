@@ -25,9 +25,10 @@ class WelcomePage(QWidget):
         # Configure navigation area
         self.configureButton = self.create_nav_button(
             "Configure",
-            "Create and modify emulator settings (Coming Soon!)"
+            "Create and modify emulator settings"
         )
-        self.configureButton.setEnabled(False)
+        #self.configureButton.setEnabled(False)
+        self.configureButton.setEnabled(True)
 
         welcomeLayout.addWidget(self.manageButton)
         welcomeLayout.addWidget(self.configureButton)
