@@ -97,7 +97,7 @@ class SettingsPage(QWidget):
 
         browseButton = QPushButton("Browse")
         browseButton.setFixedSize(80, 32)
-        browseButton.setFont(QFont("Segoe UI", 11))
+        browseButton.setFont(QFont("Segoe UI", 10))
         browseButton.clicked.connect(lambda: self.browse_path(pathInput))
 
         pathLayout.addWidget(pathInput)
