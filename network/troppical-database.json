@@ -406,6 +406,20 @@
     "is_from_github": true
   },
   {
+    "emulator_name": "PCSX2 Reliquary",
+    "emulator_logo": "https://raw.githubusercontent.com/IgorKock/Troppical/master/network/assets/pcsx2.png",
+    "emulator_desc": "PCSX2 Reliquary - PS2 Emulator for the nerds",
+    "emulator_owner": "DiscoStarslayer",
+    "emulator_repo": "pcsx2-reliquary",
+    "emulator_artifact_name": "",
+    "emulator_platform": "pc",
+    "emulator_package": "",
+    "emulator_system": "PS2",
+    "exe_path": "pcsx2-qt.exe",
+    "has_in_app_updater": true,
+    "is_from_github": true
+  },
+  {
     "emulator_name": "Cemu",
     "emulator_logo": "https://raw.githubusercontent.com/IgorKock/Troppical/master/network/assets/cemu.png",
     "emulator_desc": "A Wii U emulator",
